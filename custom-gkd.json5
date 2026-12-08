@@ -1,9 +1,9 @@
 {
   "id": 2026110202,
   "name": "杰的GDK订阅",
-  "version": 22,
+  "version": 23,
   "author": "MRIjc",
-  "description": "同步id667订阅中与原有26个应用匹配的规则；未匹配的5个应用保留原规则，并保留原有三组全局规则。",
+  "description": "仅启用应用规则中的开屏广告，其余应用规则均关闭；全局规则保持不变。",
   "updateUrl": "https://raw.githubusercontent.com/MRIjc/GKD-Universal-AdRules/main/custom-gkd.json5",
   "checkUpdateUrl": "https://raw.githubusercontent.com/MRIjc/GKD-Universal-AdRules/main/custom-gkd.version.json5",
   "supportUri": "https://github.com/MRIjc/GKD-Universal-AdRules",
@@ -4756,7 +4756,8 @@
               "snapshotUrls": "https://i.gkd.li/i/16490985"
             }
           ],
-          "order": -10
+          "order": -10,
+          "enable": true
         },
         {
           "key": 1,
@@ -4779,7 +4780,8 @@
                 "https://i.gkd.li/i/21981032"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 4,
@@ -4792,7 +4794,8 @@
               "matches": "[text=\"分享截图至\"] < ViewGroup < ViewGroup + @ViewGroup[clickable=true] > ImageView <<n [vid=\"fragment_container\"]",
               "snapshotUrls": "https://i.gkd.li/i/13473388"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 10,
@@ -4815,7 +4818,8 @@
               "snapshotUrls": "https://i.gkd.li/i/17426322",
               "exampleUrls": "https://e.gkd.li/ca2dae5b-10d8-458e-9d83-fe04652ff074"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 11,
@@ -4830,7 +4834,8 @@
             "https://i.gkd.li/i/12642845",
             "https://i.gkd.li/i/12818770",
             "https://i.gkd.li/i/13764540"
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 13,
@@ -4873,7 +4878,8 @@
               "exampleUrls": "https://e.gkd.li/018aa83b-3f0a-46b4-b084-a5e7a397ca68",
               "snapshotUrls": "https://i.gkd.li/i/18627401"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 14,
@@ -4909,7 +4915,8 @@
               "exampleUrls": "https://e.gkd.li/0a4e847f-b1b0-4667-982a-43f313305139",
               "snapshotUrls": "https://i.gkd.li/i/22287641"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 15,
@@ -4923,7 +4930,8 @@
               "exampleUrls": "https://m.gkd.li/57941037/1fd33208-e81d-4da6-a23c-4d562a8e0ae0",
               "snapshotUrls": "https://i.gkd.li/i/14881505"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 16,
@@ -4940,7 +4948,8 @@
               "exampleUrls": "https://e.gkd.li/8aef9184-d2b6-4c49-b729-82e6e76decdc",
               "snapshotUrls": "https://i.gkd.li/i/17002003"
             }
-          ]
+          ],
+          "enable": false
         }
       ]
     },
@@ -5013,7 +5022,8 @@
               "matches": "[vid=\"news_remind_laytout\"] >n [vid=\"btn_remind_close\"]",
               "snapshotUrls": "https://i.gkd.li/i/12745042"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 2,
@@ -5028,7 +5038,8 @@
               "matches": "@ImageView < ViewGroup -3 [text=\"有新版本啦!\"]",
               "snapshotUrls": "https://i.gkd.li/i/13501638"
             }
-          ]
+          ],
+          "enable": false
         }
       ]
     },
@@ -5053,7 +5064,8 @@
               ]
             }
           ],
-          "order": -10
+          "order": -10,
+          "enable": true
         },
         {
           "key": 1,
@@ -5068,7 +5080,8 @@
               "matches": "[vid=\"tvSkip\"]",
               "snapshotUrls": "https://i.gkd.li/i/12508971"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 2,
@@ -5091,7 +5104,8 @@
                 "https://i.gkd.li/i/13695096"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 3,
@@ -5112,14 +5126,16 @@
                 "https://i.gkd.li/i/15104434"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 4,
           "name": "全屏广告-弹窗广告",
           "activityIds": ".common.webview.OnlineBusinessWebkitActivity",
           "rules": "Image[text=\"tishi-close\"]",
-          "snapshotUrls": "https://i.gkd.li/i/12913804"
+          "snapshotUrls": "https://i.gkd.li/i/12913804",
+          "enable": false
         },
         {
           "key": 5,
@@ -5141,7 +5157,8 @@
               "matches": "[text^=\"开启消息通知\"] - [vid=\"ivClose\"]",
               "snapshotUrls": "https://i.gkd.li/i/15209597"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 6,
@@ -5161,7 +5178,8 @@
               "exampleUrls": "https://m.gkd.li/57941037/a97bf7a2-6e35-4922-ad0d-8677fca79f7c",
               "snapshotUrls": "https://i.gkd.li/i/13043345"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 7,
@@ -5177,7 +5195,8 @@
               "exampleUrls": "https://m.gkd.li/57941037/5dd9c9e3-f290-4b73-abdd-dc5e97a99772",
               "snapshotUrls": "https://i.gkd.li/i/15137220"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 8,
@@ -5218,7 +5237,8 @@
               "matches": "[text=\"Login with Current Number\"]",
               "snapshotUrls": "https://i.gkd.li/i/22843896"
             }
-          ]
+          ],
+          "enable": false
         }
       ]
     },
@@ -5245,7 +5265,8 @@
               "matches": "[text=\"关闭广告\"]",
               "snapshotUrls": "https://i.gkd.li/i/13070974"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 9,
@@ -5261,7 +5282,8 @@
               ],
               "exampleUrls": "https://m.gkd.li/57941037/0f4f6a7f-55ce-4f87-a4cb-97e9c7107359"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 10,
@@ -5295,7 +5317,8 @@
                 "https://i.gkd.li/i/14209001"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 12,
@@ -5311,7 +5334,8 @@
               "matches": "[text=\"开启消息通知\"] < * + [vid=\"view_alert_cancel\"][visibleToUser=true]",
               "snapshotUrls": "https://i.gkd.li/i/12695736"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 13,
@@ -5325,7 +5349,8 @@
               "matches": "WebView[text=\"天天签到\"] TextView[text=\"炫耀一下\"] + TextView[clickable=true]",
               "snapshotUrls": "https://i.gkd.li/i/13440341"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 15,
@@ -5338,7 +5363,8 @@
               "matches": "@View[clickable=true][text=\"关闭按钮\"] <<n [vid=\"view_content_container\"]",
               "snapshotUrls": "https://i.gkd.li/i/13848688"
             }
-          ]
+          ],
+          "enable": false
         }
       ]
     },
@@ -5361,7 +5387,8 @@
               "snapshotUrls": "https://i.gkd.li/i/17631261"
             }
           ],
-          "order": -10
+          "order": -10,
+          "enable": true
         },
         {
           "key": 2,
@@ -5377,7 +5404,8 @@
                 "https://i.gkd.li/i/15061832"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 3,
@@ -5409,7 +5437,8 @@
                 "https://i.gkd.li/i/28514398"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 4,
@@ -5429,7 +5458,8 @@
               "snapshotUrls": "https://i.gkd.li/i/30645964",
               "exampleUrls": "https://e.gkd.li/381e4649-718e-40e7-9d5f-4d2dd7ad8255"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 5,
@@ -5462,7 +5492,8 @@
                 "https://i.gkd.li/i/29888736"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 6,
@@ -5475,7 +5506,8 @@
               "matches": "@[vid=\"close\"][clickable=true] +2 * > [text*=\"给个好评吧\"]",
               "snapshotUrls": "https://i.gkd.li/i/22851896"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 7,
@@ -5524,7 +5556,8 @@
                 "https://i.gkd.li/i/29032119"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 8,
@@ -5564,7 +5597,8 @@
               "snapshotUrls": "https://i.gkd.li/i/30548235",
               "exampleUrls": "https://e.gkd.li/efe7800d-896d-4503-8b41-52c5d18775a6"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 9,
@@ -5595,7 +5629,8 @@
                 "https://i.gkd.li/i/30167631"
               ]
             }
-          ]
+          ],
+          "enable": false
         }
       ]
     },
@@ -5616,7 +5651,8 @@
               "matches": "[vid=\"iv_business_personal_dia_close\"]",
               "snapshotUrls": "https://i.gkd.li/i/13974483"
             }
-          ]
+          ],
+          "enable": false
         }
       ]
     },
@@ -5642,7 +5678,8 @@
               ]
             }
           ],
-          "order": -10
+          "order": -10,
+          "enable": true
         },
         {
           "key": 0,
@@ -5660,7 +5697,8 @@
                 "https://i.gkd.li/i/12775156"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 2,
@@ -5681,7 +5719,8 @@
               "matches": "[text=\"不感兴趣\"][id^=\"tv.danmaku.bili:id/reason\"]",
               "snapshotUrls": "https://i.gkd.li/i/12700243"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 3,
@@ -5700,7 +5739,8 @@
               ],
               "exampleUrls": "https://e.gkd.li/977a9ad8-63d6-4b7d-a5f8-78ba5632b91a"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 4,
@@ -5720,7 +5760,8 @@
               "excludeSnapshotUrls": "https://i.gkd.li/i/33745620",
               "exampleUrls": "https://e.gkd.li/abf8fe28-1d92-4603-9463-291f8ef66b92"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 6,
@@ -5754,7 +5795,8 @@
                 "https://i.gkd.li/i/13228977"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 7,
@@ -5790,7 +5832,8 @@
               "snapshotUrls": "https://i.gkd.li/i/31067294",
               "exampleUrls": "https://e.gkd.li/696de68a-489f-4d42-b652-afbdf7351145"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 8,
@@ -5832,7 +5875,8 @@
                 "https://i.gkd.li/i/25569011"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 9,
@@ -5855,7 +5899,8 @@
                 "https://i.gkd.li/i/21578494"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 10,
@@ -5924,7 +5969,8 @@
                 "https://i.gkd.li/i/20720187"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 11,
@@ -5939,7 +5985,8 @@
               "matches": "[text=\"开启个性化内容推荐\"] +3 [vid=\"close_button\"]",
               "snapshotUrls": "https://i.gkd.li/i/13448905"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 12,
@@ -5987,7 +6034,8 @@
               "matches": "@TextView[width<130 && height<130] - TextView[childCount=0][id=\"dialog-canvas\"] <<n [vid=\"webview\"]",
               "snapshotUrls": "https://i.gkd.li/i/23385023"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 13,
@@ -6004,7 +6052,8 @@
               "exampleUrls": "https://m.gkd.li/57941037/80e5730d-6634-4a0a-9c58-c57f7ad5e58c",
               "snapshotUrls": "https://i.gkd.li/i/15858057"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 14,
@@ -6037,7 +6086,8 @@
                 "https://i.gkd.li/i/22657666"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 15,
@@ -6113,7 +6163,8 @@
                 "https://i.gkd.li/i/25739074"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 16,
@@ -6135,7 +6186,8 @@
                 "https://i.gkd.li/i/23325994"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 17,
@@ -6158,7 +6210,8 @@
                 "https://i.gkd.li/i/23786106"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 18,
@@ -6174,7 +6227,8 @@
               ],
               "excludeSnapshotUrls": "https://i.gkd.li/i/23385023"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 19,
@@ -6203,7 +6257,8 @@
                 "https://i.gkd.li/i/23305275"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 20,
@@ -6221,7 +6276,8 @@
                 "https://i.gkd.li/i/28225187"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 21,
@@ -6234,7 +6290,8 @@
               "matches": "@[vid=\"live_combo_action_button\"] > [text=\"点赞\"]",
               "snapshotUrls": "https://i.gkd.li/i/25238947"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 22,
@@ -6249,7 +6306,8 @@
               "matches": "@[vid=\"live_combo_action_button\"] > [text=\"投喂\"]",
               "snapshotUrls": "https://i.gkd.li/i/25238945"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 23,
@@ -6306,7 +6364,8 @@
                 "https://i.gkd.li/i/30979294"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 24,
@@ -6356,7 +6415,8 @@
                 "https://i.gkd.li/i/30979294"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 25,
@@ -6406,7 +6466,8 @@
                 "https://i.gkd.li/i/30979294"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 26,
@@ -6423,7 +6484,8 @@
               "matches": "[vid=\"comment_message\"][text$=\"展开\"][clickable=true][visibleToUser=true]",
               "snapshotUrls": "https://i.gkd.li/i/25314489"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 27,
@@ -6435,7 +6497,8 @@
               "matches": "[vid=\"animation_close\"][clickable=true]",
               "snapshotUrls": "https://i.gkd.li/i/25357810"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 28,
@@ -6457,7 +6520,8 @@
                 "https://i.gkd.li/i/27551046"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 29,
@@ -6470,7 +6534,8 @@
               "matches": "@Image[text^=\"yellow-tip-close\"] <3 [childCount=3] <2 [id=\"app\"] < WebView < WebView < [vid=\"webview\"]",
               "snapshotUrls": "https://i.gkd.li/i/25563755"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 30,
@@ -6491,7 +6556,8 @@
               "matches": "Image - @TextView[text=\"展开更多\"] < View[childCount=2][visibleToUser=true] <n [id=\"app\"] < WebView < WebView < [vid=\"webview\"]",
               "snapshotUrls": "https://i.gkd.li/i/25564200"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 31,
@@ -6505,7 +6571,8 @@
               "snapshotUrls": "https://i.gkd.li/i/26240948",
               "exampleUrls": "https://e.gkd.li/027bbea9-3479-4c8c-a0b2-88fee8f03a85"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 32,
@@ -6524,7 +6591,8 @@
               ],
               "exampleUrls": "https://e.gkd.li/2fed6260-9cd4-4546-a8ea-de89fce88b5d"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 33,
@@ -6539,7 +6607,8 @@
               "snapshotUrls": "https://i.gkd.li/i/31165755",
               "exampleUrls": "https://e.gkd.li/d7565e98-d424-49e1-a137-6b7b46c48cc7"
             }
-          ]
+          ],
+          "enable": false
         }
       ]
     },
@@ -6576,7 +6645,8 @@
               "matches": "[vid=\"iv_ad\"] + [vid=\"iv_close\"]",
               "snapshotUrls": "https://i.gkd.li/i/28141509"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 9,
@@ -6591,7 +6661,8 @@
                 "https://i.gkd.li/i/30699398"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 10,
@@ -6614,7 +6685,8 @@
               "matches": "[text=\"忽略本次\"][visibleToUser=true]",
               "snapshotUrls": "https://i.gkd.li/i/14931578"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 11,
@@ -6645,7 +6717,8 @@
               ],
               "snapshotUrls": "https://i.gkd.li/i/13691701"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 12,
@@ -6660,7 +6733,8 @@
               "matches": "[vid=\"close_float_recommend\"]",
               "snapshotUrls": "https://i.gkd.li/i/13624971"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 13,
@@ -6684,7 +6758,8 @@
                 "https://i.gkd.li/i/24461973"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 14,
@@ -6696,7 +6771,8 @@
               "matches": "@[text=\"继续\"] <n * - * >4 [text^=\"您在使用数据网络，升级应用可能产生流量费用\"]",
               "snapshotUrls": "https://i.gkd.li/i/22927652"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 15,
@@ -6712,7 +6788,8 @@
               ],
               "snapshotUrls": "https://i.gkd.li/i/25607662"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 16,
@@ -6737,7 +6814,8 @@
               "matches": "@[clickable=true] >2 [text=\"应用升级\"]",
               "snapshotUrls": "https://i.gkd.li/i/26096406"
             }
-          ]
+          ],
+          "enable": false
         }
       ]
     },
@@ -6931,7 +7009,8 @@
               "matches": "[id=\"ad_area\"] > [id=\"close_btn\"]",
               "snapshotUrls": "https://i.gkd.li/i/25128394"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 3,
@@ -6946,7 +7025,8 @@
               "exampleUrls": "https://e.gkd.li/02cf5d37-8808-4abb-abf9-81f7ba8a8375",
               "snapshotUrls": "https://i.gkd.li/i/17456852"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 4,
@@ -6969,7 +7049,8 @@
               "exampleUrls": "https://e.gkd.li/b84f0579-952b-4c6c-9706-dc300eb4a555",
               "snapshotUrls": "https://i.gkd.li/i/20521452"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 5,
@@ -6985,7 +7066,8 @@
               "exampleUrls": "https://e.gkd.li/e86a59e7-9329-4931-9bdd-5f6b4f896294",
               "snapshotUrls": "https://i.gkd.li/i/21326468"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 6,
@@ -7065,7 +7147,8 @@
               "matches": "@[clickable=true] >2 [text=\"不感兴趣\"][visibleToUser=true]",
               "snapshotUrls": "https://i.gkd.li/i/24590419"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 7,
@@ -7082,7 +7165,8 @@
                 "https://i.gkd.li/i/24675589"
               ]
             }
-          ]
+          ],
+          "enable": false
         }
       ]
     },
@@ -7151,7 +7235,8 @@
               ]
             }
           ],
-          "order": -10
+          "order": -10,
+          "enable": true
         },
         {
           "key": 0,
@@ -7212,7 +7297,8 @@
               "matches": "[text=\"不感兴趣\"][clickable=true][visibleToUser=true]",
               "snapshotUrls": "https://i.gkd.li/i/21036817"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 1,
@@ -7237,7 +7323,8 @@
               "exampleUrls": "https://e.gkd.li/19b5d743-3632-4c64-8e51-b55c85070512",
               "snapshotUrls": "https://i.gkd.li/i/23096630"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 3,
@@ -7258,7 +7345,8 @@
                 "https://i.gkd.li/i/20708984"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 4,
@@ -7278,7 +7366,8 @@
                 "https://i.gkd.li/i/16448385"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 5,
@@ -7292,7 +7381,8 @@
               "exampleUrls": "https://e.gkd.li/efd366d9-1c66-4c35-b164-6f91a623e2f2",
               "snapshotUrls": "https://i.gkd.li/i/19643150"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 6,
@@ -7319,7 +7409,8 @@
               "matches": "[text=\"保存原图\"] < @[clickable=true] <n View[childCount>2] < View < View < View < ViewGroup < [id=\"android:id/content\"]",
               "snapshotUrls": "https://i.gkd.li/i/28377623"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 7,
@@ -7333,7 +7424,8 @@
               "snapshotUrls": "https://i.gkd.li/i/30532352",
               "exampleUrls": "https://e.gkd.li/dbf91283-a342-416e-a009-5b7e67301c77"
             }
-          ]
+          ],
+          "enable": false
         }
       ]
     },
@@ -7357,7 +7449,8 @@
               "excludeSnapshotUrls": "https://i.gkd.li/i/25691480"
             }
           ],
-          "order": -10
+          "order": -10,
+          "enable": true
         },
         {
           "key": 1,
@@ -7379,7 +7472,8 @@
                 "https://i.gkd.li/i/24786015"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 2,
@@ -7488,7 +7582,8 @@
               "matches": "@ViewGroup[width<86 && height<86][clickable=true][focusable=true][clickable=true] + ViewGroup [text=\"元\"]",
               "snapshotUrls": "https://i.gkd.li/i/25572172"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 6,
@@ -7519,7 +7614,8 @@
               "matches": "[text^=\"看5分钟视频\"] -2 Image",
               "snapshotUrls": "https://i.gkd.li/i/25088623"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 8,
@@ -7542,7 +7638,8 @@
                 "https://e.gkd.li/2fca1602-25f2-4ca4-b3cf-9a6fa33396af"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 9,
@@ -7570,7 +7667,8 @@
               "matches": "@[clickable=true] >2 [text=\"明日继续来领\"][visibleToUser=true]",
               "snapshotUrls": "https://i.gkd.li/i/13205634"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 10,
@@ -7595,7 +7693,8 @@
               ],
               "snapshotUrls": "https://i.gkd.li/i/13791119"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 11,
@@ -7610,7 +7709,8 @@
                 "https://i.gkd.li/i/13925380"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 12,
@@ -7645,7 +7745,8 @@
               "snapshotUrls": "https://i.gkd.li/i/28313219",
               "exampleUrls": "https://e.gkd.li/a6d0caff-1785-4ff2-b2fb-e7bffa13502f"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 16,
@@ -7660,7 +7761,8 @@
               "matches": "[text=\"青少年模式\"] < FrameLayout +5 ViewGroup [text=\"我知道了\"]",
               "snapshotUrls": "https://i.gkd.li/i/13809053"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 17,
@@ -7695,7 +7797,8 @@
                 "https://i.gkd.li/i/18371979"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 19,
@@ -7714,7 +7817,8 @@
               "exampleUrls": "https://e.gkd.li/816070f2-035d-4702-87e3-441cca8b5430",
               "snapshotUrls": "https://i.gkd.li/i/14964851"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 20,
@@ -7730,7 +7834,8 @@
               "exampleUrls": "https://e.gkd.li/4197b363-3492-4f87-a9dd-109da67bb3bf",
               "snapshotUrls": "https://i.gkd.li/i/17450614"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 21,
@@ -7743,7 +7848,8 @@
               "matches": "[text=\"搜索图片同款商品\"][visibleToUser=true]",
               "snapshotUrls": "https://i.gkd.li/i/19340768"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 22,
@@ -7793,7 +7899,8 @@
               "snapshotUrls": "https://i.gkd.li/i/25640017",
               "exampleUrls": "https://e.gkd.li/31396caf-8a11-484e-9ece-c273a05939ab"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 23,
@@ -7832,7 +7939,8 @@
               "matches": "@[desc=\"展开\"][clickable=true] - FrameLayout > ViewGroup[vid=\"pdd\"][childCount>5] >2 [text^=\"全部(\"]",
               "snapshotUrls": "https://i.gkd.li/i/29604643"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 24,
@@ -7847,7 +7955,8 @@
               "snapshotUrls": "https://i.gkd.li/i/27209280",
               "exampleUrls": "https://e.gkd.li/5e17d2de-bca9-4462-8276-7269b0ea5f49"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 25,
@@ -7862,7 +7971,8 @@
               "snapshotUrls": "https://i.gkd.li/i/28312056",
               "exampleUrls": "https://e.gkd.li/d584e0b4-6cf5-47a0-859a-7699da89ec39"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 26,
@@ -7885,7 +7995,8 @@
               "snapshotUrls": "https://i.gkd.li/i/28420002",
               "exampleUrls": "https://e.gkd.li/733ac4f0-7c2d-4a0e-80b3-6350ba229ddf"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 27,
@@ -7903,7 +8014,8 @@
               ],
               "exampleUrls": "https://e.gkd.li/3f03d2c0-9c40-43fe-9568-9eee4471e806"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 28,
@@ -7917,7 +8029,8 @@
               "snapshotUrls": "https://i.gkd.li/i/29377418",
               "exampleUrls": "https://e.gkd.li/5951f8ab-00e5-4e0d-9777-56b24a5a2dd1"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 29,
@@ -7930,7 +8043,8 @@
               "snapshotUrls": "https://i.gkd.li/i/29404575",
               "exampleUrls": "https://e.gkd.li/40505e06-9e36-45b8-a9fc-14a1ca25fea5"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 30,
@@ -7943,7 +8057,8 @@
               "snapshotUrls": "https://i.gkd.li/i/29405754",
               "exampleUrls": "https://e.gkd.li/1911b664-06cd-4594-8762-190bd4aa8eb1"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 31,
@@ -7957,7 +8072,8 @@
               "snapshotUrls": "https://i.gkd.li/i/29681036",
               "exampleUrls": "https://e.gkd.li/d2a316ea-24f1-4b0b-9768-294835cbe2c7"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 32,
@@ -7976,7 +8092,8 @@
               "exampleUrls": "https://e.gkd.li/0a6edc27-5a14-4963-8f2c-47419f107bd1",
               "snapshotUrls": "https://i.gkd.li/i/30271889"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 33,
@@ -7989,7 +8106,8 @@
               "snapshotUrls": "https://i.gkd.li/i/30295232",
               "exampleUrls": "https://e.gkd.li/a057d535-db79-4faa-9c8f-69069dee91f6"
             }
-          ]
+          ],
+          "enable": false
         }
       ]
     },
@@ -8010,7 +8128,8 @@
               "matches": "[vid=\"bupdate_tv_bottom_tip\"]",
               "snapshotUrls": "https://i.gkd.li/i/13391544"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 3,
@@ -8075,7 +8194,8 @@
               ],
               "excludeSnapshotUrls": "https://i.gkd.li/i/24420758"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 4,
@@ -8098,7 +8218,8 @@
               "exampleUrls": "https://m.gkd.li/57941037/14326e73-6c7c-4659-8493-d4b196746b2a",
               "snapshotUrls": "https://i.gkd.li/i/14456159"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 5,
@@ -8115,7 +8236,8 @@
                 "https://i.gkd.li/i/13625037"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 6,
@@ -8138,7 +8260,8 @@
               "exampleUrls": "https://m.gkd.li/57941037/31296e53-7d32-405b-b8ae-25855a02291d",
               "snapshotUrls": "https://i.gkd.li/i/14459494"
             }
-          ]
+          ],
+          "enable": false
         }
       ]
     },
@@ -8180,7 +8303,8 @@
               "matches": "RelativeLayout[childCount=2] > ImageView[id!=null] + ImageView[clickable=true][id!=null]",
               "snapshotUrls": "https://i.gkd.li/i/12639658"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 1,
@@ -8193,7 +8317,8 @@
               "matches": "[text*=\"检测到\"&&text*=\"升级\"] < ViewGroup + ViewGroup > Button > [text = \"取消\"]",
               "snapshotUrls": "https://i.gkd.li/i/12639671"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 2,
@@ -8206,7 +8331,8 @@
               "matches": "@[desc=\"关闭\"] <3 ViewGroup < [visibleToUser=true] <2 [childCount=2] < [id=\"android:id/content\"]",
               "snapshotUrls": "https://i.gkd.li/i/29299389"
             }
-          ]
+          ],
+          "enable": false
         }
       ]
     },
@@ -8253,7 +8379,8 @@
               "matches": "@Image[width<90] - [text=\"花呗服务升级\"] <<3 Dialog <2 View < View[index=parent.childCount.minus(1)] <n WebView <<4 [id=\"com.alipay.multiplatform.phone.xriver_integration:id/h5_pc_container\"]",
               "snapshotUrls": "https://i.gkd.li/i/25000603"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 1,
@@ -8299,7 +8426,8 @@
               "matches": "@[clickable=true][id$=\"iv_close\"] -2 [text*=\"权限\"][text*=\"定位\" || text*=\"位置\"][visibleToUser=true]",
               "snapshotUrls": "https://i.gkd.li/i/32203447"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 2,
@@ -8332,7 +8460,8 @@
                 "https://i.gkd.li/i/14944514"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 3,
@@ -8380,7 +8509,8 @@
               "matches": "[text=\"立即升级最新版支付宝客户端\"] < LinearLayout + [id=\"com.alipay.mobile.advertisement:id/announcementview_righticon\"]",
               "snapshotUrls": "https://i.gkd.li/i/13490797"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 4,
@@ -8421,7 +8551,8 @@
                 "https://i.gkd.li/i/24981728"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 11,
@@ -8433,7 +8564,8 @@
               "matches": "[text=\"同意协议并刷脸验证\"] < * -4 * >2 Image[visibleToUser=true]",
               "snapshotUrls": "https://i.gkd.li/i/13915022"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 12,
@@ -8456,7 +8588,8 @@
                 "https://i.gkd.li/i/17686972"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 13,
@@ -8523,7 +8656,8 @@
               "matches": "View[width=getPrev(2).width][height=getPrev(2).height] < ViewGroup - * ->2 @ImageView < [visibleToUser=true] < FrameLayout - View < ViewGroup[childCount=3] < * < * < * < FrameLayout - [vid=\"alipaylogin_layout\"]",
               "snapshotUrls": "https://i.gkd.li/i/26526026"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 14,
@@ -8558,7 +8692,8 @@
                 "https://i.gkd.li/i/31612291"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 16,
@@ -8587,7 +8722,8 @@
                 "https://i.gkd.li/i/15209602"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 17,
@@ -8620,7 +8756,8 @@
                 "https://i.gkd.li/i/30699230"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 19,
@@ -8653,7 +8790,8 @@
                 "https://i.gkd.li/i/23935930"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 21,
@@ -8703,7 +8841,8 @@
               "matches": "@TextView[text=\"15天内不再询问\"][clickable=true] -n [visibleToUser=true][text$=\"转出原因\"]",
               "snapshotUrls": "https://i.gkd.li/i/24229300"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 22,
@@ -8717,7 +8856,8 @@
               "exampleUrls": "https://m.gkd.li/57941037/e6332999-1c2b-49f0-84e1-780424a5cf2a",
               "snapshotUrls": "https://i.gkd.li/i/15289022"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 23,
@@ -8731,7 +8871,8 @@
               "exampleUrls": "https://m.gkd.li/57941037/1b788a34-68f6-43c0-8be4-e13cb8221852",
               "snapshotUrls": "https://i.gkd.li/i/16106615"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 24,
@@ -8768,7 +8909,8 @@
               ]
             }
           ],
-          "order": -10
+          "order": -10,
+          "enable": true
         },
         {
           "key": 25,
@@ -8783,7 +8925,8 @@
               "matches": "[text=\"支付宝授权\"] >3 @[childCount=0][text=\"同意\"] <<n [id=\"com.alipay.mobile.nebula:id/h5_pc_container\"]",
               "snapshotUrls": "https://i.gkd.li/i/17376764"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 26,
@@ -8813,7 +8956,8 @@
               "matches": "@TextView[clickable=true][width<110 && height<110] +n [text=\"产品动态\"]",
               "snapshotUrls": "https://i.gkd.li/i/24548034"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 27,
@@ -8833,7 +8977,8 @@
                 "https://i.gkd.li/i/24230171"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 28,
@@ -8851,7 +8996,8 @@
                 "https://i.gkd.li/i/23577538"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 29,
@@ -8878,7 +9024,8 @@
                 "https://i.gkd.li/i/25485052"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 30,
@@ -8892,7 +9039,8 @@
               "exampleUrls": "https://e.gkd.li/f2571f51-3a8c-4e47-a7c5-3363375c1b78",
               "snapshotUrls": "https://i.gkd.li/i/23158302"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 31,
@@ -8908,7 +9056,8 @@
               ],
               "snapshotUrls": "https://i.gkd.li/i/23455533"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 32,
@@ -8924,7 +9073,8 @@
               "exampleUrls": "https://e.gkd.li/4dfc8429-e633-4cab-8f0e-7cf1f86f98ce",
               "snapshotUrls": "https://i.gkd.li/i/23619464"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 33,
@@ -8944,7 +9094,8 @@
               "matches": "@ImageView[clickable=true][width<68] <2 [desc=\"底部广告\"] - [vid=\"alipaylogin_layout\"]",
               "snapshotUrls": "https://i.gkd.li/i/26330637"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 34,
@@ -8981,7 +9132,8 @@
               "matches": "[text=\"发送以下消息\"] +n * > [text$=\"不再询问\"][clickable=true]",
               "snapshotUrls": "https://i.gkd.li/i/25199524"
             }
-          ]
+          ],
+          "enable": false
         }
       ]
     },
@@ -9027,7 +9179,8 @@
               "matches": "@FrameLayout > [vid=\"icft_close\"]",
               "snapshotUrls": "https://i.gkd.li/i/13325125"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 2,
@@ -9043,7 +9196,8 @@
               "action": "clickCenter",
               "snapshotUrls": "https://i.gkd.li/i/13325125"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 3,
@@ -9060,7 +9214,8 @@
                 "https://i.gkd.li/i/13309845"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 4,
@@ -9079,7 +9234,8 @@
               "matches": "TextView[vid=\"dialog_close_button\"]",
               "snapshotUrls": "https://i.gkd.li/i/13772151"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 5,
@@ -9094,7 +9250,8 @@
               "matches": "[vid=\"btn_login\"]",
               "snapshotUrls": "https://i.gkd.li/i/13433981"
             }
-          ]
+          ],
+          "enable": false
         }
       ]
     },
@@ -9115,7 +9272,8 @@
               "matches": "[vid=\"store_feed_layer_close\"]",
               "snapshotUrls": "https://i.gkd.li/i/13248773"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 3,
@@ -9129,7 +9287,8 @@
               "matches": "[vid=\"reading_stop_read_recommend_stop\"]",
               "snapshotUrls": "https://i.gkd.li/i/13413412"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 4,
@@ -9142,7 +9301,8 @@
               "matches": "@ImageView < FrameLayout[vid=\"reading__app_ad_view__close\"]",
               "snapshotUrls": "https://i.gkd.li/i/13497902"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 5,
@@ -9164,7 +9324,8 @@
               "matches": "@TextView[vid=\"ad__feedback_close_dialog_button\"][text=\"知道了\"]",
               "snapshotUrls": "https://i.gkd.li/i/13497990"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 6,
@@ -9180,7 +9341,8 @@
               "matches": "[vid=\"general__common_dialog_view__button_frame\"] >2 [text=\"以后再说\"]",
               "snapshotUrls": "https://i.gkd.li/i/14007573"
             }
-          ]
+          ],
+          "enable": false
         }
       ]
     },
@@ -9200,7 +9362,8 @@
               "matches": "@[vid=\"iv_close\"] +2 LinearLayout >n [vid=\"btn_update\"]",
               "snapshotUrls": "https://i.gkd.li/i/12883135"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 2,
@@ -9212,7 +9375,8 @@
               "matches": "@[vid=\"iv_close\"] + [vid=\"iv_cover\"]",
               "snapshotUrls": "https://i.gkd.li/i/12883277"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 10,
@@ -9226,7 +9390,8 @@
               "matches": "@[vid=\"iv_close\"] + [text=\"开启推送\"]",
               "snapshotUrls": "https://i.gkd.li/i/13072071"
             }
-          ]
+          ],
+          "enable": false
         }
       ]
     },
@@ -9249,7 +9414,8 @@
               ],
               "snapshotUrls": "https://i.gkd.li/i/30620547"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 2,
@@ -9266,7 +9432,8 @@
               ],
               "snapshotUrls": "https://i.gkd.li/i/13684791"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 3,
@@ -9280,7 +9447,8 @@
               "snapshotUrls": "https://i.gkd.li/i/31596787",
               "exampleUrls": "https://e.gkd.li/0e381602-a24a-45fa-839d-e20999ad30f9"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 8,
@@ -9294,7 +9462,8 @@
               "matches": "[text=\"朋友推荐\"] +2 [vid=\"close\"][clickable=true]",
               "snapshotUrls": "https://i.gkd.li/i/13650523"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 9,
@@ -9323,7 +9492,8 @@
               ],
               "exampleUrls": "https://e.gkd.li/3916c33e-f0dc-45c3-8d81-db4bddf761ed"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 10,
@@ -9338,7 +9508,8 @@
                 "https://i.gkd.li/i/13946033"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 11,
@@ -9368,7 +9539,8 @@
                 "https://i.gkd.li/i/28449818"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 12,
@@ -9381,7 +9553,8 @@
               "matches": "@ImageView[clickable=true] - [text$=\"桌面小组件\"]",
               "snapshotUrls": "https://i.gkd.li/i/25208769"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 13,
@@ -9418,7 +9591,8 @@
               ],
               "excludeSnapshotUrls": "https://i.gkd.li/i/29686899"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 14,
@@ -9432,7 +9606,8 @@
               "snapshotUrls": "https://i.gkd.li/i/30344666",
               "exampleUrls": "https://e.gkd.li/b7f062ff-1bff-4990-bb67-72bd0818e5d8"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 15,
@@ -9468,7 +9643,8 @@
               ],
               "exampleUrls": "https://e.gkd.li/c1314e68-d89a-42e3-af74-c50303f5546a"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 16,
@@ -9492,7 +9668,8 @@
               ],
               "exampleUrls": "https://e.gkd.li/966b01bd-3c89-4f19-83af-7e9429ab25ed"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 17,
@@ -9519,7 +9696,8 @@
                 "https://e.gkd.li/1609405d-5a20-445d-bb2f-5de5a9b1237d"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 18,
@@ -9542,7 +9720,8 @@
               "snapshotUrls": "https://i.gkd.li/i/32755811",
               "exampleUrls": "https://e.gkd.li/1609405d-5a20-445d-bb2f-5de5a9b1237d"
             }
-          ]
+          ],
+          "enable": false
         }
       ]
     },
@@ -9585,7 +9764,8 @@
               ]
             }
           ],
-          "order": -10
+          "order": -10,
+          "enable": true
         },
         {
           "key": 0,
@@ -9605,7 +9785,8 @@
                 "https://i.gkd.li/i/13197454"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 1,
@@ -9620,7 +9801,8 @@
               "matches": "[text=\"立即更新\"] <2 * > [vid=\"button_cancel\"][text=\"以后再说\"]",
               "snapshotUrls": "https://i.gkd.li/i/13195560"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 2,
@@ -9652,7 +9834,8 @@
                 "https://i.gkd.li/i/22941348"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 3,
@@ -9663,7 +9846,8 @@
               "matches": "[text=\"是否确认退出向日葵？\"] + LinearLayout > [vid=\"button_ok\"]",
               "snapshotUrls": "https://i.gkd.li/i/13927148"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 4,
@@ -9677,7 +9861,8 @@
               "exampleUrls": "https://e.gkd.li/104ba188-b4cd-4922-b27e-f654085eb163",
               "snapshotUrls": "https://i.gkd.li/i/17782893"
             }
-          ]
+          ],
+          "enable": false
         }
       ]
     },
@@ -9706,7 +9891,8 @@
                 "https://i.gkd.li/i/19637669"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 2,
@@ -9728,7 +9914,8 @@
                 "https://i.gkd.li/i/15286330"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 3,
@@ -9751,7 +9938,8 @@
                 "https://i.gkd.li/i/15286334"
               ]
             }
-          ]
+          ],
+          "enable": false
         }
       ]
     },
@@ -9798,7 +9986,8 @@
               "matches": "@RelativeLayout[clickable=true][visibleToUser=true] - [text=\"精选必备好应用\"] <2 RelativeLayout < LinearLayout < [id=\"android:id/content\"]",
               "snapshotUrls": "https://i.gkd.li/i/13466647"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 2,
@@ -9815,7 +10004,8 @@
               "matches": "@ViewGroup[clickable=true] > [text=\"查看更多\"][visibleToUser=true]",
               "snapshotUrls": "https://i.gkd.li/i/15469126"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 3,
@@ -9843,7 +10033,8 @@
                 "https://i.gkd.li/i/15542026"
               ]
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 4,
@@ -9855,7 +10046,8 @@
               "matches": "[vid=\"arg\"][text=\"下次添加\"]",
               "snapshotUrls": "https://i.gkd.li/i/13416401"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 5,
@@ -9896,7 +10088,8 @@
               "matches": "@ImageView[clickable=true] <2 RelativeLayout[childCount=2] - FrameLayout >5 [text=\"广告\"][visibleToUser=true]",
               "snapshotUrls": "https://i.gkd.li/i/24605359"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 6,
@@ -9913,7 +10106,8 @@
               "exampleUrls": "https://e.gkd.li/1ba2de53-b533-47dc-87a4-a701d2bcacd7",
               "snapshotUrls": "https://i.gkd.li/i/18587501"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 7,
@@ -9934,7 +10128,8 @@
               "exampleUrls": "https://e.gkd.li/ce6a779c-454d-4a71-9d54-1401e615bbf7",
               "snapshotUrls": "https://i.gkd.li/i/18587745"
             }
-          ]
+          ],
+          "enable": false
         },
         {
           "key": 8,
@@ -9956,7 +10151,8 @@
                 "https://i.gkd.li/i/18587775"
               ]
             }
-          ]
+          ],
+          "enable": false
         }
       ]
     }
