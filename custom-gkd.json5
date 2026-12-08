@@ -1,9 +1,9 @@
 {
-  "id": 2026110202,
+  "id": 2026110203,
   "name": "杰的GDK订阅",
-  "version": 23,
+  "version": 24,
   "author": "MRIjc",
-  "description": "仅启用应用规则中的开屏广告，其余应用规则均关闭；全局规则保持不变。",
+  "description": "仅默认启用应用规则中的开屏广告，其余应用规则默认关闭；全局规则保持不变。",
   "updateUrl": "https://raw.githubusercontent.com/MRIjc/GKD-Universal-AdRules/main/custom-gkd.json5",
   "checkUpdateUrl": "https://raw.githubusercontent.com/MRIjc/GKD-Universal-AdRules/main/custom-gkd.version.json5",
   "supportUri": "https://github.com/MRIjc/GKD-Universal-AdRules",
