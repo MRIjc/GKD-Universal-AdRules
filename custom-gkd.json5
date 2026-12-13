@@ -1,7 +1,7 @@
 {
   "id": 2026110203,
   "name": "杰的GDK订阅",
-  "version": 24,
+  "version": 25,
   "author": "MRIjc",
   "description": "仅默认启用应用规则中的开屏广告，其余应用规则默认关闭；全局规则保持不变。",
   "updateUrl": "https://raw.githubusercontent.com/MRIjc/GKD-Universal-AdRules/main/custom-gkd.json5",
@@ -4960,8 +4960,8 @@
         {
           "key": 0,
           "name": "开屏广告-通用跳过按钮",
-          "forcedTime": 6000,
-          "priorityTime": 6000,
+          "forcedTime": 150,
+          "priorityTime": 150,
           "desc": "通用兜底规则：检测可见的“跳过”按钮；不同版本界面可能需要单独适配",
           "matchTime": 10000,
           "actionMaximum": 1,
@@ -6826,8 +6826,8 @@
         {
           "key": 0,
           "name": "开屏广告-通用跳过按钮",
-          "forcedTime": 6000,
-          "priorityTime": 6000,
+          "forcedTime": 150,
+          "priorityTime": 150,
           "desc": "通用兜底规则：检测可见的“跳过”按钮；不同版本界面可能需要单独适配",
           "matchTime": 10000,
           "actionMaximum": 1,
@@ -8272,8 +8272,8 @@
         {
           "key": 0,
           "name": "开屏广告-通用跳过按钮",
-          "forcedTime": 6000,
-          "priorityTime": 6000,
+          "forcedTime": 150,
+          "priorityTime": 150,
           "desc": "通用兜底规则：检测可见的“跳过”按钮；不同版本界面可能需要单独适配",
           "matchTime": 10000,
           "actionMaximum": 1,
@@ -9144,8 +9144,8 @@
         {
           "key": 0,
           "name": "开屏广告-通用跳过按钮",
-          "forcedTime": 6000,
-          "priorityTime": 6000,
+          "forcedTime": 150,
+          "priorityTime": 150,
           "desc": "通用兜底规则：检测可见的“跳过”按钮；不同版本界面可能需要单独适配",
           "matchTime": 10000,
           "actionMaximum": 1,
@@ -9950,8 +9950,8 @@
         {
           "key": 0,
           "name": "开屏广告-通用跳过按钮",
-          "forcedTime": 6000,
-          "priorityTime": 6000,
+          "forcedTime": 150,
+          "priorityTime": 150,
           "desc": "通用兜底规则：检测可见的“跳过”按钮；不同版本界面可能需要单独适配",
           "matchTime": 10000,
           "actionMaximum": 1,
